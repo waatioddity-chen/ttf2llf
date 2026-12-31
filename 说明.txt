@@ -1,0 +1,2 @@
+libre cad，运行程序拖入要转换的字体ttf文件，可选择实心，实心实际是小线条填充
+即可转化为llf，复制粘贴到\LibreCAD\resources\fonts的文件夹里，即可使用
